@@ -19,8 +19,8 @@
         "Statut": "Stato",
         "Tentative de ping sur : ": "Tentative de ping sur :",
         "Wake-on-lan": "Wake-on-lan",
-        "addresseIP": "addresseIP",
-        "addresseMAC": "addresseMAC"
+        "Adresse IP": "Indirizzo IP",
+        "Adresse MAC": "Indirizzo MAC"
     },
     "plugins\/networks\/desktop\/js\/networks.js": {
         "Afficher": "Mostra",

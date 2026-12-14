@@ -4,6 +4,8 @@
         "Aucune methode correspondante à : ": "Nessun metodo corrispondente a:"
     },
     "plugins\/networks\/core\/class\/networks.class.php": {
+        "Adresse IP": "Indirizzo IP",
+        "Adresse MAC": "Indirizzo MAC",
         "Echec de la commande : ": "Echec de la commande :",
         "Echec du ping sur : ": "Echec du ping sur :",
         "Erreur pour ": "Erreur pour",
@@ -18,9 +20,7 @@
         "SUBNET invalide": "SUBNET invalide",
         "Statut": "Stato",
         "Tentative de ping sur : ": "Tentative de ping sur :",
-        "Wake-on-lan": "Wake-on-lan",
-        "Adresse IP": "Indirizzo IP",
-        "Adresse MAC": "Indirizzo MAC"
+        "Wake-on-lan": "Wake-on-lan"
     },
     "plugins\/networks\/desktop\/js\/networks.js": {
         "Afficher": "Mostra",

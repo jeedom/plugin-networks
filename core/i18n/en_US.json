@@ -4,6 +4,8 @@
         "Aucune methode correspondante à : ": "No method corresponding to:"
     },
     "plugins\/networks\/core\/class\/networks.class.php": {
+        "Adresse IP": "IP address",
+        "Adresse MAC": "MAC address",
         "Echec de la commande : ": "Command failed:",
         "Echec du ping sur : ": "Ping failed on:",
         "Erreur pour ": "Error for",
@@ -18,9 +20,7 @@
         "SUBNET invalide": "Subnet invalid",
         "Statut": "Status",
         "Tentative de ping sur : ": "Tentative de ping sur :",
-        "Wake-on-lan": "Wake-on-lan",
-        "Adresse IP": "IP address",
-        "Adresse MAC": "MAC address"
+        "Wake-on-lan": "Wake-on-lan"
     },
     "plugins\/networks\/desktop\/js\/networks.js": {
         "Afficher": "Show",
@@ -42,7 +42,7 @@
         "ARP": "ARP",
         "Actions": "Shares",
         "Activer": "Activate",
-        "Adresse IP": "IP adress",
+        "Adresse IP": "IP address",
         "Adresse MAC (wol)": "MAC address (wol)",
         "Ajouter": "Add",
         "Assistant cron": "CronWizard",

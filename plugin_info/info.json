@@ -14,8 +14,8 @@
 	"require": "4.4",
 	"category": "communication",
 	"hasDependency": true,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/communication/networks/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/communication/networks/",
+	"changelog": "https://doc.jeedom.com/plugins/communication/networks/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/communication/networks/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -32,6 +32,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/communication/networks/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/communication/networks/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/communication/networks/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/communication/networks/beta/#language#/"
 }
